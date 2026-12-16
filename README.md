@@ -111,6 +111,10 @@ What `test` runs:
 - The 2.7.7 code under `third_party/call277` is a snapshot from RetroTele 0.22.0. It is newer than
   the `telegram-call-engine-c` main branch (it adds AGC and has changes in the session and crypto code).
 
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
+
 ## License and third-party notices
 
 MIT (see `LICENSE`) for the code in this repo, except:
