@@ -4,14 +4,14 @@ A portable C89 implementation of the **media plane of Telegram's call library 7.
 (client, with our own self-signed certificate), SRTP for Opus audio, the 7.0.0 signalling JSON,
 and a call session that ties them to the reflector and ICE code of the 2.7.7 engine.
 
-It is the 7.0.0 part of [RetroTele](https://github.com/manojanasuri16/RetroTele), a Telegram
+It is the 7.0.0 part of [RetroTele](https://github.com/RetroSym/RetroTele), a Telegram
 client for Nokia S60 3rd Edition phones. The 2.7.7 engine it builds on is
-[telegram-call-engine-c](https://github.com/manojanasuri16/telegram-call-engine-c).
+[telegram-call-engine-c](https://github.com/RetroSym/telegram-call-engine-c).
 
 > Not affiliated with or endorsed by Telegram. You need your own `api_id`/`api_hash`, and the
 > Telegram API terms apply to anything you build on top. The MTProto side (`phone.requestCall`,
 > the DH exchange for the call key) is not part of this repo. See
-> [mtproto-py22](https://github.com/manojanasuri16/mtproto-py22).
+> [mtproto-py22](https://github.com/RetroSym/mtproto-py22).
 
 ## Status (honest version)
 
@@ -82,9 +82,9 @@ sh build.sh symbian   # S60 FP2 and FP1 static libraries (build/fp2/call7.lib, b
 ```
 
 `symbian` needs the Symbian SDK and toolchain (GCCE, `arm-none-symbianelf-gcc`) and the libc
-shim from [RetroTLS](https://github.com/manojanasuri16/retrotls-s60). Set `SDK`, `TC` (the FP2 and
+shim from [RetroTLS](https://github.com/RetroSym/retrotls-s60). Set `SDK`, `TC` (the FP2 and
 FP1 roots) and `RTLS` (the RetroTLS checkout). The toolchain itself is in the owner's
-[Symbian toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain) repo.
+[Symbian toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain) repo.
 
 What `test` runs:
 - `tests/run_tests.py` drives `tests/dtls_peer` against `openssl s_server -dtls1_2` (ECDSA P-256,
